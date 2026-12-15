@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Created with Fritzing (http://www.fritzing.org/) -->
+<svg xmlns:svg='http://www.w3.org/2000/svg' xmlns='http://www.w3.org/2000/svg' version='1.2' baseProfile='tiny' x='0in' y='0in' width='7.86244in' height='4.95133in' viewBox='0 0 7862.44 4951.33' >
+<g partID='1120'><g transform='translate(5606.89,2066.67)' ><g id="schematic" xmlns="http://www.w3.org/2000/svg">
+<rect width="755.556" fill="white" y="77.7778" stroke="#283747" x="22.2222" height="677.778" rx="22.2222" xmlns="http://www.w3.org/2000/svg"/>
+<text fill="#102837" font-family="Arial, sans-serif" y="266.667" font-size="100" x="400" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">Buzzer activo</text>
+<line x2="200" id="p0" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="200" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="73.3333" x="200" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">IN</text>
+<g width="2.22222" fill="none" id="t0" y="932.222" x="198.889" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="400" id="p1" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="400" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="73.3333" x="400" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">3V3</text>
+<g width="2.22222" fill="none" id="t1" y="932.222" x="398.889" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="600" id="p2" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="600" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="73.3333" x="600" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">GND</text>
+<g width="2.22222" fill="none" id="t2" y="932.222" x="598.889" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+</g>
+</g></g><g partID='1110'><g transform='translate(5829.11,3866.67)' ><g id="schematic" xmlns="http://www.w3.org/2000/svg">
+<rect width="1177.78" fill="white" y="77.7778" stroke="#283747" x="22.2222" height="677.778" rx="22.2222" xmlns="http://www.w3.org/2000/svg"/>
+<text fill="#102837" font-family="Arial, sans-serif" y="266.667" font-size="100" x="611.111" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">Rel&#xe9;</text>
+<line x2="174.603" id="p0" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="174.603" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="64.4444" x="174.603" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">IN</text>
+<g width="2.22222" fill="none" id="t0" y="932.222" x="173.492" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="349.206" id="p1" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="349.206" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="64.4444" x="349.206" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">5V</text>
+<g width="2.22222" fill="none" id="t1" y="932.222" x="348.095" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="523.81" id="p2" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="523.81" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="64.4444" x="523.81" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">GND</text>
+<g width="2.22222" fill="none" id="t2" y="932.222" x="522.698" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="698.413" id="p3" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="698.413" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="64.4444" x="698.413" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">COM</text>
+<g width="2.22222" fill="none" id="t3" y="932.222" x="697.302" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="873.016" id="p4" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="873.016" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="64.4444" x="873.016" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">NO</text>
+<g width="2.22222" fill="none" id="t4" y="932.222" x="871.905" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="1047.62" id="p5" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="1047.62" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="64.4444" x="1047.62" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">NC</text>
+<g width="2.22222" fill="none" id="t5" y="932.222" x="1046.51" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+</g>
+</g></g><g partID='1100'><g transform='translate(6618,155.556)' ><g transform="matrix(1, 0, 0, 1, 101.897, -10983.3)">
+<g id="schematic">
+<g gorn="0.3.0.0.0.0" style="display:inline">
+<rect fill="#ff0000" width="393.701" id="rect13191" stroke="#000000" y="11089.5" fill-opacity="0" x="4.35335" height="590.551" gorn="0.3.0.0.0.0.0" rx="1.27678e-14" style="opacity:1;stroke-miterlimit:4;stroke-dasharray:none;" stroke-width="12.5" stroke-opacity="1"/>
+<text fill="#000000" font-size="55.5556" id="tspan13200" stroke="none" y="11231.6" fill-opacity="1" x="199.915" gorn="0.3.0.0.0.0.1" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;font-family:Droid Sans;-inkscape-font-specification:Droid Sans;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;stroke-linecap:butt;stroke-linejoin:miter;" stroke-width="11.1111" stroke-opacity="1">KY-008</text>
+<g transform="matrix(0,-1,1,0,0,0)">
+<g>
+<g>
+<g>
+<g>
+<text fill="#555555" font-size="48.6111" id="tspan13261-6" stroke="none" y="118.875" fill-opacity="1" x="-11654.7" gorn="0.3.0.0.0.0.2.0.0.0.0" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;font-family:Droid Sans;-inkscape-font-specification:Droid Sans;letter-spacing:0px;word-spacing:0px;stroke-linecap:butt;stroke-linejoin:miter;" stroke-width="11.1111" stroke-opacity="1">S</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="matrix(0,-1,1,0,0,0)">
+<g>
+<g>
+<g>
+<g>
+<text fill="#555555" font-size="48.6111" id="tspan13261-3" stroke="none" y="318.263" fill-opacity="1" x="-11657.5" gorn="0.3.0.0.0.0.3.0.0.0.0" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;font-family:Droid Sans;-inkscape-font-specification:Droid Sans;letter-spacing:0px;word-spacing:0px;stroke-linecap:butt;stroke-linejoin:miter;" stroke-width="11.1111" stroke-opacity="1">GND</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="matrix(0,-1,1,0,0,0)">
+<g>
+<g>
+<g>
+<g>
+<text fill="#555555" font-size="48.6111" id="text4315" stroke="none" y="217.688" fill-opacity="1" x="-11654.4" gorn="0.3.0.0.0.0.4.0.0.0.0" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;font-family:Droid Sans;-inkscape-font-specification:Droid Sans;letter-spacing:0px;word-spacing:0px;display:inline;stroke-linecap:butt;stroke-linejoin:miter;" stroke-width="11.1111" stroke-opacity="1">NC</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+<line fill="none" x2="102.086" id="connector0pin" stroke="#555555" gorn="0.3.0.0.0.0.5" style="display:inline;stroke-linecap:round;stroke-linejoin:round" y2="11782.2" stroke-width="8.33728" y1="11690.2" x1="102.086"/>
+<g fill="none" width="0.0166746" id="connector0terminal" stroke="none" y="11786.2" x="102.078" height="0.20055" gorn="0.3.0.0.0.0.6" stroke-width="0"/>
+<line fill="none" x2="201.204" id="connector1pin" stroke="#555555" gorn="0.3.0.0.0.0.7" style="display:inline;stroke-linecap:round;stroke-linejoin:round" y2="11782.2" stroke-width="8.32333" y1="11690.6" x1="201.204"/>
+<g fill="none" width="0.0166467" id="connector1terminal" stroke="none" y="11786.2" x="201.196" height="0.199904" gorn="0.3.0.0.0.0.8" stroke-width="0"/>
+<line fill="none" x2="302.169" id="connector2pin" stroke="#555555" gorn="0.3.0.0.0.0.9" style="display:inline;stroke-linecap:round;stroke-linejoin:round" y2="11782.2" stroke-width="8.33728" y1="11690.2" x1="302.169"/>
+<g fill="none" width="0.0166746" id="connector2terminal" stroke="none" y="11786.2" x="302.161" height="0.20055" gorn="0.3.0.0.0.0.10" stroke-width="0"/>
+</g>
+</g>
+</g>
+</g></g><g partID='1090'><g transform='translate(2162.44,188.889)' ><g id="schematic" xmlns="http://www.w3.org/2000/svg">
+<rect width="844.444" fill="white" y="77.7778" stroke="#283747" x="22.2222" height="677.778" rx="22.2222" xmlns="http://www.w3.org/2000/svg"/>
+<text fill="#102837" font-family="Arial, sans-serif" y="266.667" font-size="100" x="444.444" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">KY-032</text>
+<line x2="177.778" id="p0" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="177.778" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="73.3333" x="177.778" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">GND</text>
+<g width="2.22222" fill="none" id="t0" y="932.222" x="176.667" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="355.556" id="p1" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="355.556" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="73.3333" x="355.556" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">V+</text>
+<g width="2.22222" fill="none" id="t1" y="932.222" x="354.444" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="533.333" id="p2" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="533.333" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="73.3333" x="533.333" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">OUT</text>
+<g width="2.22222" fill="none" id="t2" y="932.222" x="532.222" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="711.111" id="p3" stroke="#8b9899" y2="933.333" xmlns="http://www.w3.org/2000/svg" stroke-width="11.11111111111111" x1="711.111" y1="755.556"/>
+<text fill="#213349" font-family="Arial, sans-serif" y="711.111" font-size="73.3333" x="711.111" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">EN</text>
+<g width="2.22222" fill="none" id="t3" y="932.222" x="710" height="2.22222" xmlns="http://www.w3.org/2000/svg"/>
+</g>
+</g></g><g partID='1080'><g transform='translate(3762.44,3688.89)' ><g id="schematic">
+<g>
+<path d="M187.5,207.861L137.5,207.861c-2.68056,0,-4.86111,-2.16667,-4.86111,-4.86111s2.16667,-4.86111,4.86111,-4.86111L187.5,198.139c2.68056,0,4.86111,2.16667,4.86111,4.86111S190.194,207.861,187.5,207.861z"/>
+</g>
+<g>
+<path d="M137.5,207.861L87.5,207.861c-2.68056,0,-4.86111,-2.16667,-4.86111,-4.86111s2.18056,-4.86111,4.86111,-4.86111l50,0c2.68056,0,4.86111,2.16667,4.86111,4.86111S140.181,207.861,137.5,207.861z"/>
+</g>
+<g>
+<polygon fill="#FFFFFF" points="137.5,203,87.5,103,137.5,103,187.5,103"/>
+<path d="M137.5,213.861L79.6389,98.1389l115.736,0L137.5,213.861zM95.3611,107.861L137.5,192.139l42.1389,-84.2778L95.3611,107.861z"/>
+</g>
+<g>
+<path d="M137.5,206.125c-1.72222,0,-3.125,-1.40278,-3.125,-3.125l0,-100c0,-1.72222,1.40278,-3.125,3.125,-3.125s3.125,1.40278,3.125,3.125l0,100C140.611,204.722,139.222,206.125,137.5,206.125z"/>
+</g>
+<g>
+<path d="M25,168.625c-0.805556,0,-1.59722,-0.291667,-2.20833,-0.902778c-1.22222,-1.22222,-1.22222,-3.19444,0,-4.41667l32.5,-32.5139c1.22222,-1.22222,3.19444,-1.22222,4.41667,0s1.22222,3.19444,0,4.41667l-32.5,32.5139C26.5972,168.333,25.8056,168.625,25,168.625z"/>
+</g>
+<g>
+<path d="M30,213.625c-0.805556,0,-1.59722,-0.291667,-2.20833,-0.902778c-1.22222,-1.22222,-1.22222,-3.19444,0,-4.41667l32.5,-32.5c1.22222,-1.22222,3.19444,-1.22222,4.41667,0s1.22222,3.19444,0,4.41667l-32.5,32.5C31.6111,213.319,30.8056,213.625,30,213.625z"/>
+</g>
+<g id="connector0pin">
+<path fill="#787878" d="M137.5,307.861c-2.68056,0,-4.86111,-2.16667,-4.86111,-4.86111l0,-100c0,-2.68056,2.16667,-4.86111,4.86111,-4.86111s4.86111,2.16667,4.86111,4.86111l0,100C142.347,305.694,140.181,307.861,137.5,307.861z"/>
+</g>
+<g id="connector0terminal">
+<rect fill="none" width="0.0138889" y="303" x="137.5" height="0.0138889"/>
+</g>
+<g transform="matrix(1, 0, 0, 1, 47.625, 89.2528)">
+<g>
+<g transform="rotate(270)">
+<g>
+<g enable-background="new    ">
+<path fill="#787878" d="M-161.764,76.9444l-12.375,0L-174.139,74.8333l4.75,-5.16667c0.680556,-0.736111,1.29167,-1.40278,1.81944,-2.01389s0.986111,-1.19444,1.375,-1.77778c0.361111,-0.583333,0.652778,-1.16667,0.861111,-1.73611c0.208333,-0.597222,0.291667,-1.22222,0.291667,-1.91667c0,-0.527778,-0.0694444,-1,-0.236111,-1.41667s-0.375,-0.75,-0.652778,-1.04167c-0.291667,-0.277778,-0.625,-0.486111,-1.01389,-0.638889s-0.833333,-0.222222,-1.30556,-0.222222c-0.861111,0,-1.63889,0.180556,-2.31944,0.527778c-0.708333,0.333333,-1.36111,0.791667,-1.98611,1.33333l-1.38889,-1.61111c0.347222,-0.319444,0.763889,-0.638889,1.16667,-0.902778c0.402778,-0.291667,0.875,-0.541667,1.34722,-0.75s0.986111,-0.361111,1.51389,-0.5c0.527778,-0.111111,1.09722,-0.180556,1.68056,-0.180556c0.875,0,1.65278,0.125,2.34722,0.361111c0.708333,0.25,1.30556,0.597222,1.79167,1.05556c0.486111,0.444444,0.875,1,1.13889,1.65278c0.263889,0.666667,0.388889,1.40278,0.388889,2.22222c0,0.777778,-0.125,1.5,-0.361111,2.19444c-0.236111,0.694444,-0.569444,1.38889,-0.972222,2.05556c-0.430556,0.666667,-0.916667,1.34722,-1.51389,2.02778c-0.569444,0.680556,-1.20833,1.38889,-1.88889,2.11111L-171.111,74.5833l0,0.111111l9.34722,0L-161.764,76.9444z"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g id="connector1pin">
+<path fill="#787878" d="M137.5,107.861c-2.68056,0,-4.86111,-2.18056,-4.86111,-4.86111l0,-100c0,-2.68056,2.16667,-4.86111,4.86111,-4.86111s4.86111,2.18056,4.86111,4.86111l0,100C142.347,105.681,140.181,107.861,137.5,107.861z"/>
+</g>
+<g id="connector1terminal">
+<polygon fill="none" points="137.5,3,137.514,3,137.514,3"/>
+</g>
+<g transform="matrix(1, 0, 0, 1, 47.625, 18.6972)">
+<g>
+<g transform="rotate(270)">
+<g>
+<g enable-background="new    ">
+<path fill="#787878" d="M-36.3333,76.9444l-2.38889,0L-38.7222,64.5556c0,-0.388889,0,-0.805556,0,-1.25s0.0138889,-0.875,0.0277778,-1.31944c0.0138889,-0.444444,0.0277778,-0.875,0.0416667,-1.27778c0.0138889,-0.388889,0.0277778,-0.75,0.0277778,-1.05556c-0.152778,0.166667,-0.291667,0.291667,-0.402778,0.416667s-0.236111,0.236111,-0.361111,0.333333s-0.25,0.222222,-0.388889,0.347222c-0.138889,0.111111,-0.291667,0.263889,-0.486111,0.416667l-2.01389,1.63889l-1.30556,-1.66667l5.19444,-4.05556l2.02778,0L-36.3611,76.9444z"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g>
+<path d="M2.5,188l15,-35.0139l20,19.9722L2.5,188z"/>
+</g>
+<g>
+<path d="M7.5,233l15,-35.0139l19.9722,19.9722L7.5,233z"/>
+</g>
+</g>
+</g></g><g partID='1070'><g transform='translate(2695.78,3822.22)' ><g id="schematic" xmlns="http://www.w3.org/2000/svg">
+<line stroke-linecap="round" x2="119.861" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="104.861" y1="43"/>
+<line stroke-linecap="round" x2="144.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="119.861" y1="3"/>
+<line stroke-linecap="round" x2="169.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="144.862" y1="83"/>
+<line stroke-linecap="round" x2="194.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="169.862" y1="3"/>
+<line stroke-linecap="round" x2="219.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="194.862" y1="83"/>
+<line stroke-linecap="round" x2="244.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="219.862" y1="3"/>
+<line stroke-linecap="round" x2="269.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="244.862" y1="83"/>
+<line stroke-linecap="round" x2="294.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="269.862" y1="3"/>
+<line stroke-linecap="round" x2="304.862" stroke="#000000" y2="43" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="294.862" y1="83"/>
+<line stroke-linecap="round" connectorname="2" x2="304.862" id="connector1pin" stroke="#787878" y2="43" xmlns="http://www.w3.org/2000/svg" class="pin" stroke-width="9.72224" x1="404.864" y1="43"/>
+<g width="0.00393702" fill="none" id="connector1terminal" y="43" stroke="none" x="404.864" height="0.00393701" xmlns="http://www.w3.org/2000/svg" class="terminal" stroke-width="0"/>
+<text fill="#8c8c8c" font-family="'Droid Sans'" stroke="none" font-size="34.7223" y="28.4167" x="354.862" text-anchor="middle" xmlns="http://www.w3.org/2000/svg" class="text" stroke-width="0">2</text>
+<line stroke-linecap="round" connectorname="1" x2="104.861" id="connector0pin" stroke="#787878" y2="43" xmlns="http://www.w3.org/2000/svg" class="pin" stroke-width="9.72224" x1="4.86112" y1="43"/>
+<g width="0.00393702" fill="none" id="connector0terminal" y="43" stroke="none" x="4.86112" height="0.00393701" xmlns="http://www.w3.org/2000/svg" class="terminal" stroke-width="0"/>
+<text fill="#8c8c8c" font-family="'Droid Sans'" stroke="none" font-size="34.7223" y="28.4167" x="54.8612" text-anchor="middle" xmlns="http://www.w3.org/2000/svg" class="text" stroke-width="0">1</text>
+</g>
+</g></g><g partID='1060'><g transform='translate(5284.67,1122.22)' ><g transform='matrix(0,1,-1,0,0,0)'  ><g id="schematic" xmlns="http://www.w3.org/2000/svg">
+<line stroke-linecap="round" x2="119.861" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="104.861" y1="43"/>
+<line stroke-linecap="round" x2="144.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="119.861" y1="3"/>
+<line stroke-linecap="round" x2="169.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="144.862" y1="83"/>
+<line stroke-linecap="round" x2="194.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="169.862" y1="3"/>
+<line stroke-linecap="round" x2="219.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="194.862" y1="83"/>
+<line stroke-linecap="round" x2="244.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="219.862" y1="3"/>
+<line stroke-linecap="round" x2="269.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="244.862" y1="83"/>
+<line stroke-linecap="round" x2="294.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="269.862" y1="3"/>
+<line stroke-linecap="round" x2="304.862" stroke="#000000" y2="43" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="294.862" y1="83"/>
+<line stroke-linecap="round" connectorname="2" x2="304.862" id="connector1pin" stroke="#787878" y2="43" xmlns="http://www.w3.org/2000/svg" class="pin" stroke-width="9.72224" x1="404.864" y1="43"/>
+<g width="0.00393702" fill="none" id="connector1terminal" y="43" stroke="none" x="404.864" height="0.00393701" xmlns="http://www.w3.org/2000/svg" class="terminal" stroke-width="0"/>
+<text fill="#8c8c8c" font-family="'Droid Sans'" stroke="none" font-size="34.7223" y="28.4167" x="354.862" text-anchor="middle" xmlns="http://www.w3.org/2000/svg" class="text" stroke-width="0">2</text>
+<line stroke-linecap="round" connectorname="1" x2="104.861" id="connector0pin" stroke="#787878" y2="43" xmlns="http://www.w3.org/2000/svg" class="pin" stroke-width="9.72224" x1="4.86112" y1="43"/>
+<g width="0.00393702" fill="none" id="connector0terminal" y="43" stroke="none" x="4.86112" height="0.00393701" xmlns="http://www.w3.org/2000/svg" class="terminal" stroke-width="0"/>
+<text fill="#8c8c8c" font-family="'Droid Sans'" stroke="none" font-size="34.7223" y="28.4167" x="54.8612" text-anchor="middle" xmlns="http://www.w3.org/2000/svg" class="text" stroke-width="0">1</text>
+</g>
+</g></g></g><g partID='1050'><g transform='translate(3184.67,733.333)' ><g id="schematic" xmlns="http://www.w3.org/2000/svg">
+<line stroke-linecap="round" x2="119.861" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="104.861" y1="43"/>
+<line stroke-linecap="round" x2="144.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="119.861" y1="3"/>
+<line stroke-linecap="round" x2="169.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="144.862" y1="83"/>
+<line stroke-linecap="round" x2="194.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="169.862" y1="3"/>
+<line stroke-linecap="round" x2="219.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="194.862" y1="83"/>
+<line stroke-linecap="round" x2="244.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="219.862" y1="3"/>
+<line stroke-linecap="round" x2="269.862" stroke="#000000" y2="3" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="244.862" y1="83"/>
+<line stroke-linecap="round" x2="294.862" stroke="#000000" y2="83" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="269.862" y1="3"/>
+<line stroke-linecap="round" x2="304.862" stroke="#000000" y2="43" xmlns="http://www.w3.org/2000/svg" class="other" stroke-width="6.00002" x1="294.862" y1="83"/>
+<line stroke-linecap="round" connectorname="2" x2="304.862" id="connector1pin" stroke="#787878" y2="43" xmlns="http://www.w3.org/2000/svg" class="pin" stroke-width="9.72224" x1="404.864" y1="43"/>
+<g width="0.00393702" fill="none" id="connector1terminal" y="43" stroke="none" x="404.864" height="0.00393701" xmlns="http://www.w3.org/2000/svg" class="terminal" stroke-width="0"/>
+<text fill="#8c8c8c" font-family="'Droid Sans'" stroke="none" font-size="34.7223" y="28.4167" x="354.862" text-anchor="middle" xmlns="http://www.w3.org/2000/svg" class="text" stroke-width="0">2</text>
+<line stroke-linecap="round" connectorname="1" x2="104.861" id="connector0pin" stroke="#787878" y2="43" xmlns="http://www.w3.org/2000/svg" class="pin" stroke-width="9.72224" x1="4.86112" y1="43"/>
+<g width="0.00393702" fill="none" id="connector0terminal" y="43" stroke="none" x="4.86112" height="0.00393701" xmlns="http://www.w3.org/2000/svg" class="terminal" stroke-width="0"/>
+<text fill="#8c8c8c" font-family="'Droid Sans'" stroke="none" font-size="34.7223" y="28.4167" x="54.8612" text-anchor="middle" xmlns="http://www.w3.org/2000/svg" class="text" stroke-width="0">1</text>
+</g>
+</g></g><g partID='1040'><g transform='translate(4229.11,744.444)' ><g id="schematic">
+<path fill="#FFFFFF" stroke="#000000" d="M404.861,5c55.2361,0,100,44.7639,100.014,99.9861c0.0138889,55.2222,-44.7639,100,-99.9861,100.014c0,0,-0.0138889,0,-0.0277778,0l-200,0c-55.2361,0.0138889,-100,-44.7639,-100.014,-99.9861c0,-55.2361,44.7639,-100,99.9861,-100.014c0.0138889,0,0.0138889,0,0.0277778,0L404.861,5z" stroke-width="12.5"/>
+<line fill="none" stroke-linecap="round" x2="244.861" stroke="#000000" y2="25" stroke-width="6.94444" x1="244.861" y1="5"/>
+<path fill="none" stroke="#000000" d="M244.861,25c0,11.0417,8.97222,20,20,20" stroke-width="6.94444"/>
+<line fill="none" stroke-linecap="round" x2="354.861" stroke="#000000" y2="45" stroke-width="6.94444" x1="264.861" y1="45"/>
+<path fill="none" stroke="#000000" d="M354.861,45c8.29167,0,15.0139,6.70833,15.0139,15c0,8.27778,-6.70833,15,-15,15c0,0,0,0,-0.0138889,0" stroke-width="6.94444"/>
+<line fill="none" stroke-linecap="round" x2="354.861" stroke="#000000" y2="75" stroke-width="6.94444" x1="254.861" y1="75"/>
+<path fill="none" stroke="#000000" d="M254.861,105c-8.29167,0,-15,-6.70833,-15,-15s6.70833,-15,15,-15l0,0" stroke-width="6.94444"/>
+<line fill="none" stroke-linecap="round" x2="354.861" stroke="#000000" y2="105" stroke-width="6.94444" x1="254.861" y1="105"/>
+<path fill="none" stroke="#000000" d="M354.861,105c8.29167,0,15.0139,6.70833,15.0139,14.9861c0.0138889,8.29167,-6.69444,15.0139,-14.9861,15.0139c-0.0138889,0,-0.0138889,0,-0.0277778,0" stroke-width="6.94444"/>
+<line fill="none" stroke-linecap="round" x2="354.861" stroke="#000000" y2="135" stroke-width="6.94444" x1="254.861" y1="135"/>
+<path fill="none" stroke="#000000" d="M254.861,165c-8.29167,0,-15,-6.72222,-15,-15c0,-8.29167,6.70833,-15,15,-15l0,0" stroke-width="6.94444"/>
+<line fill="none" stroke-linecap="round" x2="344.861" stroke="#000000" y2="165" stroke-width="6.94444" x1="254.861" y1="165"/>
+<path fill="none" stroke="#000000" d="M364.861,185c0,-11.0417,-8.95833,-19.9861,-20,-19.9861l0,0" stroke-width="6.94444"/>
+<line fill="none" stroke-linecap="round" x2="364.861" stroke="#000000" y2="205" stroke-width="6.94444" x1="364.861" y1="185"/>
+<line fill="none" stroke-linecap="round" x2="104.861" id="connector0pin" stroke="#787878" y2="105" stroke-width="10.4167" x1="4.86111" y1="105"/>
+<g fill="none" width="0" id="connector0terminal" y="105" x="4.86111" height="0"/>
+<g transform="matrix(1, 0, 0, 1, 45.2986, 90.4208)">
+<text fill="#8C8C8C" font-family="'DroidSans'" font-size="34.7222">1</text>
+</g>
+<line fill="none" stroke-linecap="round" x2="504.861" id="connector1pin" stroke="#787878" y2="105" stroke-width="10.4167" x1="604.875" y1="105"/>
+<g fill="none" width="0" id="connector1terminal" y="105" x="604.875" height="0"/>
+<g transform="matrix(1, 0, 0, 1, 545.299, 90.4208)">
+<text fill="#8C8C8C" font-family="'DroidSans'" font-size="34.7222">2</text>
+</g>
+</g>
+</g></g><g partID='1030'><g transform='translate(4040.22,2311.11)' ><g id="schematic">
+<line fill="none" stroke-linecap="round" x2="300" stroke="#000000" y2="154.986" stroke-width="9.72222" x1="275" y1="154.986"/>
+<line fill="none" stroke-linecap="round" x2="275" stroke="#000000" y2="104.986" stroke-width="9.72222" x1="100" y1="154.986"/>
+<circle fill="none" stroke="#000000" cy="154.986" r="5" stroke-width="9.72222" cx="100"/>
+<circle fill="none" stroke="#000000" cy="154.986" r="5" stroke-width="9.72222" cx="300"/>
+<g transform="matrix(1, 0, 0, 1, 38.35, 37.75)">
+<text fill="#787878" font-family="'DroidSans'" font-size="27.7778">1</text>
+</g>
+<g transform="matrix(1, 0, 0, 1, 341.722, 37.75)">
+<text fill="#787878" font-family="'DroidSans'" font-size="27.7778">2</text>
+</g>
+<g transform="matrix(1, 0, 0, 1, 38.35, 233.931)">
+<text fill="#787878" font-family="'DroidSans'" font-size="27.7778">1</text>
+</g>
+<g transform="matrix(1, 0, 0, 1, 341.722, 233.931)">
+<text fill="#787878" font-family="'DroidSans'" font-size="27.7778">2</text>
+</g>
+<line fill="none" stroke-linecap="round" x2="300" stroke="#000000" y2="254.986" stroke-width="9.72222" x1="300" y1="55"/>
+<line fill="none" stroke-linecap="round" x2="100" stroke="#000000" y2="254.986" stroke-width="9.72222" x1="100" y1="55"/>
+<line fill="none" stroke-linecap="round" x2="100" id="connector3pin" stroke="#555555" y2="254.986" stroke-width="9.72222" x1="4.47222" y1="254.986"/>
+<line fill="none" stroke-linecap="round" x2="100" id="connector2pin" stroke="#555555" y2="55" stroke-width="9.72222" x1="4.47222" y1="55"/>
+<g fill="none" id="connector2terminal" points="11.4167,59.4583,11.625,50.5556,0,50.5556,0,59.4583"/>
+<g fill="none" id="connector3terminal" points="11.4167,259.639,11.625,250.736,0,250.736,0,259.639"/>
+<line fill="none" stroke-linecap="round" x2="300" id="connector1pin" stroke="#555555" y2="254.986" stroke-width="9.72222" x1="395.153" y1="254.986"/>
+<g fill="none" width="13.8056" id="connector1terminal" y="250.083" x="386.194" height="9.33333"/>
+<g fill="none" width="15.1111" id="connector0terminal" y="50" x="384.889" height="9.98611"/>
+<line fill="none" stroke-linecap="round" x2="300" id="connector0pin" stroke="#555555" y2="55" stroke-width="9.72222" x1="395.153" y1="55"/>
+</g>
+</g></g><g partID='1020'><g transform='translate(2629.11,2311.11)' ><g id="schematic">
+<line fill="none" stroke-linecap="round" x2="300" stroke="#000000" y2="154.986" stroke-width="9.72222" x1="275" y1="154.986"/>
+<line fill="none" stroke-linecap="round" x2="275" stroke="#000000" y2="104.986" stroke-width="9.72222" x1="100" y1="154.986"/>
+<circle fill="none" stroke="#000000" cy="154.986" r="5" stroke-width="9.72222" cx="100"/>
+<circle fill="none" stroke="#000000" cy="154.986" r="5" stroke-width="9.72222" cx="300"/>
+<g transform="matrix(1, 0, 0, 1, 38.35, 37.75)">
+<text fill="#787878" font-family="'DroidSans'" font-size="27.7778">1</text>
+</g>
+<g transform="matrix(1, 0, 0, 1, 341.722, 37.75)">
+<text fill="#787878" font-family="'DroidSans'" font-size="27.7778">2</text>
+</g>
+<g transform="matrix(1, 0, 0, 1, 38.35, 233.931)">
+<text fill="#787878" font-family="'DroidSans'" font-size="27.7778">1</text>
+</g>
+<g transform="matrix(1, 0, 0, 1, 341.722, 233.931)">
+<text fill="#787878" font-family="'DroidSans'" font-size="27.7778">2</text>
+</g>
+<line fill="none" stroke-linecap="round" x2="300" stroke="#000000" y2="254.986" stroke-width="9.72222" x1="300" y1="55"/>
+<line fill="none" stroke-linecap="round" x2="100" stroke="#000000" y2="254.986" stroke-width="9.72222" x1="100" y1="55"/>
+<line fill="none" stroke-linecap="round" x2="100" id="connector3pin" stroke="#555555" y2="254.986" stroke-width="9.72222" x1="4.47222" y1="254.986"/>
+<line fill="none" stroke-linecap="round" x2="100" id="connector2pin" stroke="#555555" y2="55" stroke-width="9.72222" x1="4.47222" y1="55"/>
+<g fill="none" id="connector2terminal" points="11.4167,59.4583,11.625,50.5556,0,50.5556,0,59.4583"/>
+<g fill="none" id="connector3terminal" points="11.4167,259.639,11.625,250.736,0,250.736,0,259.639"/>
+<line fill="none" stroke-linecap="round" x2="300" id="connector1pin" stroke="#555555" y2="254.986" stroke-width="9.72222" x1="395.153" y1="254.986"/>
+<g fill="none" width="13.8056" id="connector1terminal" y="250.083" x="386.194" height="9.33333"/>
+<g fill="none" width="15.1111" id="connector0terminal" y="50" x="384.889" height="9.98611"/>
+<line fill="none" stroke-linecap="round" x2="300" id="connector0pin" stroke="#555555" y2="55" stroke-width="9.72222" x1="395.153" y1="55"/>
+</g>
+</g></g><g partID='1010'><g transform='translate(195.778,1800)' ><g id="schematic" xmlns="http://www.w3.org/2000/svg">
+<rect width="887.5" fill="#FFFFFF" stroke-linecap="round" y="6.25" stroke="#000000" x="206.25" height="1087.5" xmlns="http://www.w3.org/2000/svg" class="interior rect" stroke-width="12.5"/>
+<g stroke-linecap="round" font-family="'Droid Sans'" stroke="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0">
+<g fill="none" id="pins" font-size="48.611" xmlns="http://www.w3.org/2000/svg">
+<g id="pins-left" text-anchor="start" xmlns="http://www.w3.org/2000/svg">
+<line x2="204.861" id="connector0pin" stroke="#787878" y2="200" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="4.8611" y1="200"/>
+<text fill="#8c8c8c" y="209.72" x="224.306" xmlns="http://www.w3.org/2000/svg">RST</text>
+<g width="9.7222" id="connector0terminal" y="195.138" x="-4.8611" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="204.861" id="connector1pin" stroke="#787878" y2="300" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="4.8611" y1="300"/>
+<text fill="#8c8c8c" y="309.72" x="224.306" xmlns="http://www.w3.org/2000/svg">A0</text>
+<g width="9.7222" id="connector1terminal" y="295.138" x="-4.8611" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="204.861" id="connector2pin" stroke="#787878" y2="400" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="4.8611" y1="400"/>
+<text fill="#8c8c8c" y="409.72" x="224.306" xmlns="http://www.w3.org/2000/svg">D0</text>
+<g width="9.7222" id="connector2terminal" y="395.138" x="-4.8611" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="204.861" id="connector3pin" stroke="#787878" y2="500" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="4.8611" y1="500"/>
+<text fill="#8c8c8c" y="509.72" x="224.306" xmlns="http://www.w3.org/2000/svg">D5</text>
+<g width="9.7222" id="connector3terminal" y="495.138" x="-4.8611" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="204.861" id="connector4pin" stroke="#787878" y2="600" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="4.8611" y1="600"/>
+<text fill="#8c8c8c" y="609.72" x="224.306" xmlns="http://www.w3.org/2000/svg">D6</text>
+<g width="9.7222" id="connector4terminal" y="595.138" x="-4.8611" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="204.861" id="connector5pin" stroke="#787878" y2="700" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="4.8611" y1="700"/>
+<text fill="#8c8c8c" y="709.72" x="224.306" xmlns="http://www.w3.org/2000/svg">D7</text>
+<g width="9.7222" id="connector5terminal" y="695.138" x="-4.8611" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="204.861" id="connector6pin" stroke="#787878" y2="800" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="4.8611" y1="800"/>
+<text fill="#8c8c8c" y="809.72" x="224.306" xmlns="http://www.w3.org/2000/svg">D8</text>
+<g width="9.7222" id="connector6terminal" y="795.138" x="-4.8611" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="204.861" id="connector7pin" stroke="#787878" y2="900" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="4.8611" y1="900"/>
+<text fill="#8c8c8c" y="909.72" x="224.306" xmlns="http://www.w3.org/2000/svg">3V3</text>
+<g width="9.7222" id="connector7terminal" y="895.138" x="-4.8611" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+</g>
+<g id="right" text-anchor="end" xmlns="http://www.w3.org/2000/svg">
+<line x2="1295.14" id="connector8pin" stroke="#787878" y2="900" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="1095.14" y1="900"/>
+<text fill="#8c8c8c" y="909.72" x="1075.69" xmlns="http://www.w3.org/2000/svg">5V</text>
+<g width="9.7222" id="connector8terminal" y="895.138" x="1295.14" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="1295.14" id="connector9pin" stroke="#787878" y2="800" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="1095.14" y1="800"/>
+<text fill="#8c8c8c" y="809.72" x="1075.69" xmlns="http://www.w3.org/2000/svg">G</text>
+<g width="9.7222" id="connector9terminal" y="795.138" x="1295.14" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="1295.14" id="connector10pin" stroke="#787878" y2="700" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="1095.14" y1="700"/>
+<text fill="#8c8c8c" y="709.72" x="1075.69" xmlns="http://www.w3.org/2000/svg">D4</text>
+<g width="9.7222" id="connector10terminal" y="695.138" x="1295.14" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="1295.14" id="connector11pin" stroke="#787878" y2="600" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="1095.14" y1="600"/>
+<text fill="#8c8c8c" y="609.72" x="1075.69" xmlns="http://www.w3.org/2000/svg">D3</text>
+<g width="9.7222" id="connector11terminal" y="595.138" x="1295.14" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="1295.14" id="connector12pin" stroke="#787878" y2="500" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="1095.14" y1="500"/>
+<text fill="#8c8c8c" y="509.72" x="1075.69" xmlns="http://www.w3.org/2000/svg">D2</text>
+<g width="9.7222" id="connector12terminal" y="495.138" x="1295.14" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="1295.14" id="connector13pin" stroke="#787878" y2="400" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="1095.14" y1="400"/>
+<text fill="#8c8c8c" y="409.72" x="1075.69" xmlns="http://www.w3.org/2000/svg">D1</text>
+<g width="9.7222" id="connector13terminal" y="395.138" x="1295.14" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="1295.14" id="connector14pin" stroke="#787878" y2="300" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="1095.14" y1="300"/>
+<text fill="#8c8c8c" y="309.72" x="1075.69" xmlns="http://www.w3.org/2000/svg">RX</text>
+<g width="9.7222" id="connector14terminal" y="295.138" x="1295.14" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+<line x2="1295.14" id="connector15pin" stroke="#787878" y2="200" xmlns="http://www.w3.org/2000/svg" stroke-width="9.7222" x1="1095.14" y1="200"/>
+<text fill="#8c8c8c" y="209.72" x="1075.69" xmlns="http://www.w3.org/2000/svg">TX</text>
+<g width="9.7222" id="connector15terminal" y="195.138" x="1295.14" height="9.7222" xmlns="http://www.w3.org/2000/svg"/>
+</g>
+</g>
+<text fill="#000000" id="label" font-size="59.028" y="551.181" x="650.394" text-anchor="middle" xmlns="http://www.w3.org/2000/svg">WeMos D1 mini</text>
+</g>
+</g>
+</g></g><g partID='2990'><line stroke-linecap='round' stroke='#333f52' x1='6206.89' y1='3066.67' x2='6206.89' y2='3000' stroke-width='12' /></g><g partID='2980'><line stroke-linecap='round' stroke='#333f52' x1='6195.78' y1='3066.67' x2='6206.89' y2='3066.67' stroke-width='12' /></g><g partID='2970'><line stroke-linecap='round' stroke='#333f52' x1='6195.78' y1='3155.56' x2='6195.78' y2='3066.67' stroke-width='12' /></g><g partID='2960'><line stroke-linecap='round' stroke='#333f52' x1='1662.44' y1='3155.56' x2='6195.78' y2='3155.56' stroke-width='12' /></g><g partID='2950'><line stroke-linecap='round' stroke='#333f52' x1='1662.44' y1='2577.78' x2='1662.44' y2='3155.56' stroke-width='12' /></g><g partID='2940'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2577.78' x2='1662.44' y2='2577.78' stroke-width='12' /></g><g partID='2930'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2600' x2='1529.11' y2='2577.78' stroke-width='12' /></g><g partID='2920'><line stroke-linecap='round' stroke='#333f52' x1='1495.78' y1='2600' x2='1529.11' y2='2600' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2600" r="20" stroke-width="0" stroke="none" /><g partID='2910'><line stroke-linecap='round' stroke='#e05b33' x1='6006.89' y1='3066.67' x2='6006.89' y2='3000' stroke-width='12' /></g><g partID='2900'><line stroke-linecap='round' stroke='#e05b33' x1='6018' y1='3066.67' x2='6006.89' y2='3066.67' stroke-width='12' /></g><g partID='2890'><line stroke-linecap='round' stroke='#e05b33' x1='6018' y1='3111.11' x2='6018' y2='3066.67' stroke-width='12' /></g><g partID='2880'><line stroke-linecap='round' stroke='#e05b33' x1='151.333' y1='3111.11' x2='6018' y2='3111.11' stroke-width='12' /></g><g partID='2870'><line stroke-linecap='round' stroke='#e05b33' x1='151.333' y1='2700' x2='151.333' y2='3111.11' stroke-width='12' /></g><g partID='2860'><line stroke-linecap='round' stroke='#e05b33' x1='195.778' y1='2700' x2='151.333' y2='2700' stroke-width='12' /></g><circle  fill="black" cx="195.778" cy="2700" r="20" stroke-width="0" stroke="none" /><g partID='2850'><line stroke-linecap='round' stroke='#886838' x1='5806.89' y1='3066.67' x2='5806.89' y2='3000' stroke-width='12' /></g><g partID='2840'><line stroke-linecap='round' stroke='#886838' x1='4359.67' y1='3066.67' x2='5806.89' y2='3066.67' stroke-width='12' /></g><g partID='2830'><line stroke-linecap='round' stroke='#886838' x1='3636.06' y1='3066.67' x2='4359.67' y2='3066.67' stroke-width='12' /></g><g partID='2820'><line stroke-linecap='round' stroke='#886838' x1='2912.44' y1='3066.67' x2='3636.06' y2='3066.67' stroke-width='12' /></g><g partID='2810'><line stroke-linecap='round' stroke='#886838' x1='2188.83' y1='3066.67' x2='2912.44' y2='3066.67' stroke-width='12' /></g><g partID='2800'><line stroke-linecap='round' stroke='#886838' x1='1465.22' y1='3066.67' x2='2188.83' y2='3066.67' stroke-width='12' /></g><g partID='2790'><line stroke-linecap='round' stroke='#886838' x1='741.611' y1='3066.67' x2='1465.22' y2='3066.67' stroke-width='12' /></g><g partID='2780'><line stroke-linecap='round' stroke='#886838' x1='18' y1='3066.67' x2='741.611' y2='3066.67' stroke-width='12' /></g><g partID='2770'><line stroke-linecap='round' stroke='#886838' x1='18' y1='2488.89' x2='18' y2='3066.67' stroke-width='12' /></g><g partID='2760'><line stroke-linecap='round' stroke='#886838' x1='151.333' y1='2488.89' x2='18' y2='2488.89' stroke-width='12' /></g><g partID='2750'><line stroke-linecap='round' stroke='#886838' x1='151.333' y1='2500' x2='151.333' y2='2488.89' stroke-width='12' /></g><g partID='2740'><line stroke-linecap='round' stroke='#886838' x1='195.778' y1='2500' x2='151.333' y2='2500' stroke-width='12' /></g><g partID='2730'><line stroke-linecap='round' stroke='#333f52' x1='6352.92' y1='4844.44' x2='6352.92' y2='4800' stroke-width='12' /></g><g partID='2720'><line stroke-linecap='round' stroke='#333f52' x1='6373.56' y1='4844.44' x2='6352.92' y2='4844.44' stroke-width='12' /></g><g partID='2710'><line stroke-linecap='round' stroke='#333f52' x1='6373.56' y1='4933.33' x2='6373.56' y2='4844.44' stroke-width='12' /></g><g partID='2700'><line stroke-linecap='round' stroke='#333f52' x1='5484.67' y1='4933.33' x2='6373.56' y2='4933.33' stroke-width='12' /></g><g partID='2690'><line stroke-linecap='round' stroke='#333f52' x1='5484.67' y1='3466.67' x2='5484.67' y2='4933.33' stroke-width='12' /></g><g partID='2680'><line stroke-linecap='round' stroke='#333f52' x1='1618' y1='3466.67' x2='5484.67' y2='3466.67' stroke-width='12' /></g><g partID='2670'><line stroke-linecap='round' stroke='#333f52' x1='1618' y1='2577.78' x2='1618' y2='3466.67' stroke-width='12' /></g><g partID='2660'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2577.78' x2='1618' y2='2577.78' stroke-width='12' /></g><g partID='2650'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2600' x2='1529.11' y2='2577.78' stroke-width='12' /></g><g partID='2640'><line stroke-linecap='round' stroke='#333f52' x1='1495.78' y1='2600' x2='1529.11' y2='2600' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2600" r="20" stroke-width="0" stroke="none" /><g partID='2630'><line stroke-linecap='round' stroke='#be3548' x1='6178.32' y1='4844.44' x2='6178.32' y2='4800' stroke-width='12' /></g><g partID='2620'><line stroke-linecap='round' stroke='#be3548' x1='6195.78' y1='4844.44' x2='6178.32' y2='4844.44' stroke-width='12' /></g><g partID='2610'><line stroke-linecap='round' stroke='#be3548' x1='6195.78' y1='4888.89' x2='6195.78' y2='4844.44' stroke-width='12' /></g><g partID='2600'><line stroke-linecap='round' stroke='#be3548' x1='1529.11' y1='4888.89' x2='6195.78' y2='4888.89' stroke-width='12' /></g><g partID='2590'><line stroke-linecap='round' stroke='#be3548' x1='1529.11' y1='2700' x2='1529.11' y2='4888.89' stroke-width='12' /></g><g partID='2580'><line stroke-linecap='round' stroke='#be3548' x1='1495.78' y1='2700' x2='1529.11' y2='2700' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2700" r="20" stroke-width="0" stroke="none" /><g partID='2570'><line stroke-linecap='round' stroke='#455dc3' x1='6003.71' y1='4844.44' x2='6003.71' y2='4800' stroke-width='12' /></g><g partID='2560'><line stroke-linecap='round' stroke='#455dc3' x1='5529.11' y1='4844.44' x2='6003.71' y2='4844.44' stroke-width='12' /></g><g partID='2550'><line stroke-linecap='round' stroke='#455dc3' x1='5529.11' y1='2044.44' x2='5529.11' y2='4844.44' stroke-width='12' /></g><g partID='2540'><line stroke-linecap='round' stroke='#455dc3' x1='2506.89' y1='2044.44' x2='5529.11' y2='2044.44' stroke-width='12' /></g><g partID='2530'><line stroke-linecap='round' stroke='#455dc3' x1='2506.89' y1='2177.78' x2='2506.89' y2='2044.44' stroke-width='12' /></g><g partID='2520'><line stroke-linecap='round' stroke='#455dc3' x1='1529.11' y1='2177.78' x2='2506.89' y2='2177.78' stroke-width='12' /></g><g partID='2510'><line stroke-linecap='round' stroke='#455dc3' x1='1529.11' y1='2200' x2='1529.11' y2='2177.78' stroke-width='12' /></g><g partID='2500'><line stroke-linecap='round' stroke='#455dc3' x1='1495.78' y1='2200' x2='1529.11' y2='2200' stroke-width='12' /></g><g partID='2490'><line stroke-linecap='round' stroke='#333f52' x1='6995.78' y1='958.585' x2='7022.07' y2='958.585' stroke-width='12' /></g><g partID='2480'><line stroke-linecap='round' stroke='#333f52' x1='6995.78' y1='1600' x2='6995.78' y2='958.585' stroke-width='12' /></g><g partID='2470'><line stroke-linecap='round' stroke='#333f52' x1='5662.44' y1='1600' x2='6995.78' y2='1600' stroke-width='12' /></g><g partID='2460'><line stroke-linecap='round' stroke='#333f52' x1='4329.11' y1='1600' x2='5662.44' y2='1600' stroke-width='12' /></g><g partID='2450'><line stroke-linecap='round' stroke='#333f52' x1='2995.78' y1='1600' x2='4329.11' y2='1600' stroke-width='12' /></g><g partID='2440'><line stroke-linecap='round' stroke='#333f52' x1='1662.44' y1='1600' x2='2995.78' y2='1600' stroke-width='12' /></g><g partID='2430'><line stroke-linecap='round' stroke='#333f52' x1='1662.44' y1='2577.78' x2='1662.44' y2='1600' stroke-width='12' /></g><g partID='2420'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2577.78' x2='1662.44' y2='2577.78' stroke-width='12' /></g><g partID='2410'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2600' x2='1529.11' y2='2577.78' stroke-width='12' /></g><g partID='2400'><line stroke-linecap='round' stroke='#333f52' x1='1495.78' y1='2600' x2='1529.11' y2='2600' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2600" r="20" stroke-width="0" stroke="none" /><g partID='2390'><line stroke-linecap='round' stroke='#be3548' x1='6862.44' y1='958.585' x2='6821.98' y2='958.585' stroke-width='12' /></g><g partID='2380'><line stroke-linecap='round' stroke='#be3548' x1='6862.44' y1='1155.56' x2='6862.44' y2='958.585' stroke-width='12' /></g><g partID='2370'><line stroke-linecap='round' stroke='#be3548' x1='5573.56' y1='1155.56' x2='6862.44' y2='1155.56' stroke-width='12' /></g><g partID='2360'><line stroke-linecap='round' stroke='#be3548' x1='5573.56' y1='2711.11' x2='5573.56' y2='1155.56' stroke-width='12' /></g><g partID='2350'><line stroke-linecap='round' stroke='#be3548' x1='3551.33' y1='2711.11' x2='5573.56' y2='2711.11' stroke-width='12' /></g><g partID='2340'><line stroke-linecap='round' stroke='#be3548' x1='1529.11' y1='2711.11' x2='3551.33' y2='2711.11' stroke-width='12' /></g><g partID='2330'><line stroke-linecap='round' stroke='#be3548' x1='1529.11' y1='2700' x2='1529.11' y2='2711.11' stroke-width='12' /></g><g partID='2320'><line stroke-linecap='round' stroke='#be3548' x1='1495.78' y1='2700' x2='1529.11' y2='2700' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2700" r="20" stroke-width="0" stroke="none" /><g partID='2310'><line stroke-linecap='round' stroke='#333f52' x1='2340.22' y1='1200' x2='2340.22' y2='1122.22' stroke-width='12' /></g><g partID='2300'><line stroke-linecap='round' stroke='#333f52' x1='2329.11' y1='1200' x2='2340.22' y2='1200' stroke-width='12' /></g><g partID='2290'><line stroke-linecap='round' stroke='#333f52' x1='2329.11' y1='1377.78' x2='2329.11' y2='1200' stroke-width='12' /></g><g partID='2280'><line stroke-linecap='round' stroke='#333f52' x1='1618' y1='1377.78' x2='2329.11' y2='1377.78' stroke-width='12' /></g><g partID='2270'><line stroke-linecap='round' stroke='#333f52' x1='1618' y1='2577.78' x2='1618' y2='1377.78' stroke-width='12' /></g><g partID='2260'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2577.78' x2='1618' y2='2577.78' stroke-width='12' /></g><g partID='2250'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2600' x2='1529.11' y2='2577.78' stroke-width='12' /></g><g partID='2240'><line stroke-linecap='round' stroke='#333f52' x1='1495.78' y1='2600' x2='1529.11' y2='2600' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2600" r="20" stroke-width="0" stroke="none" /><g partID='2230'><line stroke-linecap='round' stroke='#e05b33' x1='2518' y1='1200' x2='2518' y2='1122.22' stroke-width='12' /></g><g partID='2220'><line stroke-linecap='round' stroke='#e05b33' x1='2506.89' y1='1200' x2='2518' y2='1200' stroke-width='12' /></g><g partID='2210'><line stroke-linecap='round' stroke='#e05b33' x1='2506.89' y1='1333.33' x2='2506.89' y2='1200' stroke-width='12' /></g><g partID='2200'><line stroke-linecap='round' stroke='#e05b33' x1='62.4444' y1='1333.33' x2='2506.89' y2='1333.33' stroke-width='12' /></g><g partID='2190'><line stroke-linecap='round' stroke='#e05b33' x1='62.4444' y1='2711.11' x2='62.4444' y2='1333.33' stroke-width='12' /></g><g partID='2180'><line stroke-linecap='round' stroke='#e05b33' x1='151.333' y1='2711.11' x2='62.4444' y2='2711.11' stroke-width='12' /></g><g partID='2170'><line stroke-linecap='round' stroke='#e05b33' x1='151.333' y1='2700' x2='151.333' y2='2711.11' stroke-width='12' /></g><g partID='2160'><line stroke-linecap='round' stroke='#e05b33' x1='195.778' y1='2700' x2='151.333' y2='2700' stroke-width='12' /></g><circle  fill="black" cx="195.778" cy="2700" r="20" stroke-width="0" stroke="none" /><g partID='2150'><line stroke-linecap='round' stroke='#087d71' x1='2695.78' y1='1200' x2='2695.78' y2='1122.22' stroke-width='12' /></g><g partID='2140'><line stroke-linecap='round' stroke='#087d71' x1='2684.67' y1='1200' x2='2695.78' y2='1200' stroke-width='12' /></g><g partID='2130'><line stroke-linecap='round' stroke='#087d71' x1='2684.67' y1='1288.89' x2='2684.67' y2='1200' stroke-width='12' /></g><g partID='2120'><line stroke-linecap='round' stroke='#087d71' x1='1529.11' y1='1288.89' x2='2684.67' y2='1288.89' stroke-width='12' /></g><g partID='2110'><line stroke-linecap='round' stroke='#087d71' x1='1529.11' y1='2300' x2='1529.11' y2='1288.89' stroke-width='12' /></g><g partID='2100'><line stroke-linecap='round' stroke='#087d71' x1='1495.78' y1='2300' x2='1529.11' y2='2300' stroke-width='12' /></g><g partID='2090'><line stroke-linecap='round' stroke='#333f52' x1='3899.95' y1='4044.44' x2='3899.95' y2='3991.9' stroke-width='12' /></g><g partID='2080'><line stroke-linecap='round' stroke='#333f52' x1='3884.67' y1='4044.44' x2='3899.95' y2='4044.44' stroke-width='12' /></g><g partID='2070'><line stroke-linecap='round' stroke='#333f52' x1='3884.67' y1='4088.89' x2='3884.67' y2='4044.44' stroke-width='12' /></g><g partID='2060'><line stroke-linecap='round' stroke='#333f52' x1='1573.56' y1='4088.89' x2='3884.67' y2='4088.89' stroke-width='12' /></g><g partID='2050'><line stroke-linecap='round' stroke='#333f52' x1='1573.56' y1='2577.78' x2='1573.56' y2='4088.89' stroke-width='12' /></g><g partID='2040'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2577.78' x2='1573.56' y2='2577.78' stroke-width='12' /></g><g partID='2030'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2600' x2='1529.11' y2='2577.78' stroke-width='12' /></g><g partID='2020'><line stroke-linecap='round' stroke='#333f52' x1='1495.78' y1='2600' x2='1529.11' y2='2600' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2600" r="20" stroke-width="0" stroke="none" /><g partID='2010'><line stroke-linecap='round' stroke='#be7825' x1='3973.56' y1='3691.89' x2='3899.95' y2='3691.89' stroke-width='12' /></g><g partID='2000'><line stroke-linecap='round' stroke='#be7825' x1='3973.56' y1='4044.44' x2='3973.56' y2='3691.89' stroke-width='12' /></g><g partID='1990'><line stroke-linecap='round' stroke='#be7825' x1='3129.11' y1='4044.44' x2='3973.56' y2='4044.44' stroke-width='12' /></g><g partID='1980'><line stroke-linecap='round' stroke='#be7825' x1='3129.11' y1='3865.22' x2='3129.11' y2='4044.44' stroke-width='12' /></g><g partID='1970'><line stroke-linecap='round' stroke='#be7825' x1='3100.64' y1='3865.22' x2='3129.11' y2='3865.22' stroke-width='12' /></g><g partID='1960'><line stroke-linecap='round' stroke='#be7825' x1='2640.22' y1='3865.22' x2='2700.64' y2='3865.22' stroke-width='12' /></g><g partID='1950'><line stroke-linecap='round' stroke='#be7825' x1='2640.22' y1='3866.67' x2='2640.22' y2='3865.22' stroke-width='12' /></g><g partID='1940'><line stroke-linecap='round' stroke='#be7825' x1='106.889' y1='3866.67' x2='2640.22' y2='3866.67' stroke-width='12' /></g><g partID='1930'><line stroke-linecap='round' stroke='#be7825' x1='106.889' y1='2177.78' x2='106.889' y2='3866.67' stroke-width='12' /></g><g partID='1920'><line stroke-linecap='round' stroke='#be7825' x1='151.333' y1='2177.78' x2='106.889' y2='2177.78' stroke-width='12' /></g><g partID='1910'><line stroke-linecap='round' stroke='#be7825' x1='151.333' y1='2200' x2='151.333' y2='2177.78' stroke-width='12' /></g><g partID='1900'><line stroke-linecap='round' stroke='#be7825' x1='195.778' y1='2200' x2='151.333' y2='2200' stroke-width='12' /></g><g partID='1890'><line stroke-linecap='round' stroke='#333f52' x1='5241.66' y1='1555.56' x2='5241.66' y2='1527.09' stroke-width='12' /></g><g partID='1880'><line stroke-linecap='round' stroke='#333f52' x1='1573.56' y1='1555.56' x2='5241.66' y2='1555.56' stroke-width='12' /></g><g partID='1870'><line stroke-linecap='round' stroke='#333f52' x1='1573.56' y1='2577.78' x2='1573.56' y2='1555.56' stroke-width='12' /></g><g partID='1860'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2577.78' x2='1573.56' y2='2577.78' stroke-width='12' /></g><g partID='1850'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2600' x2='1529.11' y2='2577.78' stroke-width='12' /></g><g partID='1840'><line stroke-linecap='round' stroke='#333f52' x1='1495.78' y1='2600' x2='1529.11' y2='2600' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2600" r="20" stroke-width="0" stroke="none" /><g partID='1830'><line stroke-linecap='round' stroke='#933c91' x1='4862.44' y1='849.444' x2='4833.99' y2='849.444' stroke-width='12' /></g><circle  fill="black" cx="4833.99" cy="849.444" r="20" stroke-width="0" stroke="none" /><g partID='1820'><line stroke-linecap='round' stroke='#933c91' x1='4862.44' y1='1244.44' x2='4862.44' y2='849.444' stroke-width='12' /></g><g partID='1810'><line stroke-linecap='round' stroke='#933c91' x1='106.889' y1='1244.44' x2='4862.44' y2='1244.44' stroke-width='12' /></g><g partID='1800'><line stroke-linecap='round' stroke='#933c91' x1='106.889' y1='2088.89' x2='106.889' y2='1244.44' stroke-width='12' /></g><g partID='1790'><line stroke-linecap='round' stroke='#933c91' x1='151.333' y1='2088.89' x2='106.889' y2='2088.89' stroke-width='12' /></g><g partID='1780'><line stroke-linecap='round' stroke='#933c91' x1='151.333' y1='2100' x2='151.333' y2='2088.89' stroke-width='12' /></g><g partID='1770'><line stroke-linecap='round' stroke='#933c91' x1='195.778' y1='2100' x2='151.333' y2='2100' stroke-width='12' /></g><g partID='1760'><line stroke-linecap='round' stroke='#933c91' x1='5306.89' y1='1127.09' x2='5241.66' y2='1127.09' stroke-width='12' /></g><g partID='1750'><line stroke-linecap='round' stroke='#933c91' x1='5306.89' y1='1111.11' x2='5306.89' y2='1127.09' stroke-width='12' /></g><g partID='1740'><line stroke-linecap='round' stroke='#933c91' x1='5618' y1='1111.11' x2='5306.89' y2='1111.11' stroke-width='12' /></g><g partID='1730'><line stroke-linecap='round' stroke='#933c91' x1='5618' y1='844.444' x2='5618' y2='1111.11' stroke-width='12' /></g><g partID='1720'><line stroke-linecap='round' stroke='#933c91' x1='4862.44' y1='844.444' x2='5618' y2='844.444' stroke-width='12' /></g><g partID='1710'><line stroke-linecap='round' stroke='#933c91' x1='4862.44' y1='849.444' x2='4862.44' y2='844.444' stroke-width='12' /></g><g partID='1700'><line stroke-linecap='round' stroke='#933c91' x1='4833.99' y1='849.444' x2='4862.44' y2='849.444' stroke-width='12' /></g><circle  fill="black" cx="4833.99" cy="849.444" r="20" stroke-width="0" stroke="none" /><g partID='1690'><line stroke-linecap='round' stroke='#e05b33' x1='4195.78' y1='849.444' x2='4233.97' y2='849.444' stroke-width='12' /></g><g partID='1680'><line stroke-linecap='round' stroke='#e05b33' x1='4195.78' y1='755.556' x2='4195.78' y2='849.444' stroke-width='12' /></g><g partID='1670'><line stroke-linecap='round' stroke='#e05b33' x1='3906.89' y1='755.556' x2='4195.78' y2='755.556' stroke-width='12' /></g><g partID='1660'><line stroke-linecap='round' stroke='#e05b33' x1='3762.44' y1='755.556' x2='3906.89' y2='755.556' stroke-width='12' /></g><g partID='1650'><line stroke-linecap='round' stroke='#e05b33' x1='3618' y1='755.556' x2='3762.44' y2='755.556' stroke-width='12' /></g><g partID='1640'><line stroke-linecap='round' stroke='#e05b33' x1='3618' y1='776.335' x2='3618' y2='755.556' stroke-width='12' /></g><g partID='1630'><line stroke-linecap='round' stroke='#e05b33' x1='3589.53' y1='776.335' x2='3618' y2='776.335' stroke-width='12' /></g><g partID='1620'><line stroke-linecap='round' stroke='#e05b33' x1='3129.11' y1='776.335' x2='3189.53' y2='776.335' stroke-width='12' /></g><g partID='1610'><line stroke-linecap='round' stroke='#e05b33' x1='3129.11' y1='1200' x2='3129.11' y2='776.335' stroke-width='12' /></g><g partID='1600'><line stroke-linecap='round' stroke='#e05b33' x1='151.333' y1='1200' x2='3129.11' y2='1200' stroke-width='12' /></g><g partID='1590'><line stroke-linecap='round' stroke='#e05b33' x1='151.333' y1='2700' x2='151.333' y2='1200' stroke-width='12' /></g><g partID='1580'><line stroke-linecap='round' stroke='#e05b33' x1='195.778' y1='2700' x2='151.333' y2='2700' stroke-width='12' /></g><circle  fill="black" cx="195.778" cy="2700" r="20" stroke-width="0" stroke="none" /><g partID='1570'><line stroke-linecap='round' stroke='#333f52' x1='4018' y1='2366.12' x2='4046.03' y2='2366.12' stroke-width='12' /></g><g partID='1560'><line stroke-linecap='round' stroke='#333f52' x1='4018' y1='2666.67' x2='4018' y2='2366.12' stroke-width='12' /></g><g partID='1550'><line stroke-linecap='round' stroke='#333f52' x1='1573.56' y1='2666.67' x2='4018' y2='2666.67' stroke-width='12' /></g><g partID='1540'><line stroke-linecap='round' stroke='#333f52' x1='1573.56' y1='2577.78' x2='1573.56' y2='2666.67' stroke-width='12' /></g><g partID='1530'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2577.78' x2='1573.56' y2='2577.78' stroke-width='12' /></g><g partID='1520'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2600' x2='1529.11' y2='2577.78' stroke-width='12' /></g><g partID='1510'><line stroke-linecap='round' stroke='#333f52' x1='1495.78' y1='2600' x2='1529.11' y2='2600' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2600" r="20" stroke-width="0" stroke="none" /><g partID='1500'><line stroke-linecap='round' stroke='#0a6bad' x1='4462.44' y1='2366.1' x2='4432.67' y2='2366.1' stroke-width='12' /></g><g partID='1490'><line stroke-linecap='round' stroke='#0a6bad' x1='4462.44' y1='2088.89' x2='4462.44' y2='2366.1' stroke-width='12' /></g><g partID='1480'><line stroke-linecap='round' stroke='#0a6bad' x1='2551.33' y1='2088.89' x2='4462.44' y2='2088.89' stroke-width='12' /></g><g partID='1470'><line stroke-linecap='round' stroke='#0a6bad' x1='2551.33' y1='2488.89' x2='2551.33' y2='2088.89' stroke-width='12' /></g><g partID='1460'><line stroke-linecap='round' stroke='#0a6bad' x1='1529.11' y1='2488.89' x2='2551.33' y2='2488.89' stroke-width='12' /></g><g partID='1450'><line stroke-linecap='round' stroke='#0a6bad' x1='1529.11' y1='2500' x2='1529.11' y2='2488.89' stroke-width='12' /></g><g partID='1440'><line stroke-linecap='round' stroke='#0a6bad' x1='1495.78' y1='2500' x2='1529.11' y2='2500' stroke-width='12' /></g><g partID='1430'><line stroke-linecap='round' stroke='#333f52' x1='2595.78' y1='2366.12' x2='2634.92' y2='2366.12' stroke-width='12' /></g><g partID='1420'><line stroke-linecap='round' stroke='#333f52' x1='2595.78' y1='2577.78' x2='2595.78' y2='2366.12' stroke-width='12' /></g><g partID='1410'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2577.78' x2='2595.78' y2='2577.78' stroke-width='12' /></g><g partID='1400'><line stroke-linecap='round' stroke='#333f52' x1='1529.11' y1='2600' x2='1529.11' y2='2577.78' stroke-width='12' /></g><g partID='1390'><line stroke-linecap='round' stroke='#333f52' x1='1495.78' y1='2600' x2='1529.11' y2='2600' stroke-width='12' /></g><circle  fill="black" cx="1495.78" cy="2600" r="20" stroke-width="0" stroke="none" /><g partID='1380'><line stroke-linecap='round' stroke='#407b33' x1='3084.67' y1='2366.1' x2='3021.56' y2='2366.1' stroke-width='12' /></g><g partID='1370'><line stroke-linecap='round' stroke='#407b33' x1='3084.67' y1='2622.22' x2='3084.67' y2='2366.1' stroke-width='12' /></g><g partID='1360'><line stroke-linecap='round' stroke='#407b33' x1='1529.11' y1='2622.22' x2='3084.67' y2='2622.22' stroke-width='12' /></g><g partID='1350'><line stroke-linecap='round' stroke='#407b33' x1='1529.11' y1='2400' x2='1529.11' y2='2622.22' stroke-width='12' /></g><g partID='1340'><line stroke-linecap='round' stroke='#407b33' x1='1495.78' y1='2400' x2='1529.11' y2='2400' stroke-width='12' /></g><g partID='1090' id='partLabel'><g transform='translate(2162.44,33.3333)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>KY-032 / CONTEO</text></g></g></g><g partID='1120' id='partLabel'><g transform='translate(5606.89,1911.11)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>BUZZER / AVISO</text></g></g></g><g partID='1110' id='partLabel'><g transform='translate(5829.11,3711.11)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>REL&#xc9; / MOTOR</text></g></g></g><g partID='1100' id='partLabel'><g transform='translate(6618,0)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>KY-008 / EMISOR</text></g></g></g><g partID='1070' id='partLabel'><g transform='translate(2695.78,3666.67)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>220 &#x3a9;</text></g></g></g><g partID='1020' id='partLabel'><g transform='translate(2629.11,2155.56)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>MARCHA</text></g></g></g><g partID='1030' id='partLabel'><g transform='translate(4040.22,2155.56)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>PARO</text></g></g></g><g partID='1080' id='partLabel'><g transform='translate(3762.44,3533.33)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>LED rojo</text></g></g></g><g partID='1040' id='partLabel'><g transform='translate(4229.11,588.889)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>LDR / RECEPTOR</text></g></g></g><g partID='1060' id='partLabel'><g transform='translate(5284.67,966.667)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>10 k&#x3a9;</text></g></g></g><g partID='1010' id='partLabel'><g transform='translate(195.778,1644.44)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>Wemos D1 mini</text></g></g></g><g partID='1050' id='partLabel'><g transform='translate(3184.67,577.778)' ><g font-size='111.111' font-style='normal' font-weight='normal' fill='#000000' font-family="'DroidSans'" id='schematicLabel' fill-opacity='1' stroke='none' ><text x='0' y='83.3333'>1 k&#x3a9;</text></g></g></g></svg>
